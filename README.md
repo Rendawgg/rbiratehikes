@@ -1,5 +1,5 @@
 # RBI tightening and small vs large firms: H1 (yearly) and H2 (yearly + quarterly)
-
+Names: Maan, Renaya
 ## Files
 - `fe_tools.py`: shared regression code (firm/time fixed effects, firm-clustered SE)
 - `yearly_h1_h2.py`: yearly tests of H1 and H2 → `yearly_output/`
