@@ -1,0 +1,241 @@
+outcome,label,hyp,spec,term,coef,se,p,nobs,firms
+leverage,Leverage (debt / assets),H1,(1) No controls,s_during,-0.01604271479073046,0.011436552492278507,0.16158053309631065,1394,349
+leverage,Leverage (debt / assets),H1,(1) No controls,s_sust,-0.0257887526924849,0.017892209565583996,0.15038793744265086,1394,349
+leverage,Leverage (debt / assets),H1,(2) Main: + FY22 controls x period,s_during,-0.022414829647011126,0.012504940885057353,0.07392491864749763,1394,349
+leverage,Leverage (debt / assets),H1,(2) Main: + FY22 controls x period,s_sust,-0.03526497180699804,0.016487095596751735,0.03313579455716583,1394,349
+leverage,Leverage (debt / assets),H1,(3) + COVID exposure x period,s_during,-0.022441103624878743,0.012465153995839117,0.07267802890347004,1394,349
+leverage,Leverage (debt / assets),H1,(3) + COVID exposure x period,s_sust,-0.03530144072431543,0.016494554381777386,0.03303441310714895,1394,349
+leverage,Leverage (debt / assets),H1,(4) Sector x year FE,s_during,-0.013198069963826364,0.011689969210798781,0.2596720812854696,1394,349
+leverage,Leverage (debt / assets),H1,(4) Sector x year FE,s_sust,-0.013056314573331038,0.01705965482854044,0.44459208139193196,1394,349
+leverage,Leverage (debt / assets),H1,Bottom vs top third,s_during,-0.0235474543335563,0.014092072277638784,0.09607562768212767,930,233
+leverage,Leverage (debt / assets),H1,Bottom vs top third,s_sust,-0.037978913839299015,0.02013698097178331,0.06054038968059871,930,233
+leverage,Leverage (debt / assets),H1,Borrowers only (debt >= 1% TA in FY22),s_during,-0.03395880485299729,0.013224912088713566,0.010703389656120164,1242,311
+leverage,Leverage (debt / assets),H1,Borrowers only (debt >= 1% TA in FY22),s_sust,-0.047286392839265244,0.017936213903011654,0.008801897112287186,1242,311
+tl_ta,Total liabilities / assets (debt + other liab.),H1,(1) No controls,s_during,-0.018443401708367106,0.013266682382185034,0.16535529777593777,1394,349
+tl_ta,Total liabilities / assets (debt + other liab.),H1,(1) No controls,s_sust,-0.03527769229999801,0.01877525071824671,0.0610874023407444,1394,349
+tl_ta,Total liabilities / assets (debt + other liab.),H1,(2) Main: + FY22 controls x period,s_during,-0.02322949204121037,0.015016150179208963,0.122780034938883,1394,349
+tl_ta,Total liabilities / assets (debt + other liab.),H1,(2) Main: + FY22 controls x period,s_sust,-0.04358521191125357,0.017645544783144916,0.013988735162405865,1394,349
+tl_ta,Total liabilities / assets (debt + other liab.),H1,(3) + COVID exposure x period,s_during,-0.023271088979934598,0.0149276468091194,0.11992293804725293,1394,349
+tl_ta,Total liabilities / assets (debt + other liab.),H1,(3) + COVID exposure x period,s_sust,-0.04357072583025261,0.017673560398397202,0.014171683317328657,1394,349
+tl_ta,Total liabilities / assets (debt + other liab.),H1,(4) Sector x year FE,s_during,-0.014222046442089213,0.013360406545814217,0.2878438981303913,1394,349
+tl_ta,Total liabilities / assets (debt + other liab.),H1,(4) Sector x year FE,s_sust,-0.018654007603299723,0.017524603407099038,0.28786436443975405,1394,349
+tl_ta,Total liabilities / assets (debt + other liab.),H1,Bottom vs top third,s_during,-0.018449420205580682,0.017631789554996977,0.29647801493054654,930,233
+tl_ta,Total liabilities / assets (debt + other liab.),H1,Bottom vs top third,s_sust,-0.04632949184199695,0.022293580742834936,0.03879502121386972,930,233
+tl_ta,Total liabilities / assets (debt + other liab.),H1,Borrowers only (debt >= 1% TA in FY22),s_during,-0.0389322464331033,0.014784038508803764,0.008877434775349217,1242,311
+tl_ta,Total liabilities / assets (debt + other liab.),H1,Borrowers only (debt >= 1% TA in FY22),s_sust,-0.05766144580267902,0.018960300549629567,0.0025578197525296708,1242,311
+ol_ta,Other liabilities / assets,H1,(1) No controls,s_during,-0.002400686917636632,0.005645519777751688,0.6709263514062725,1394,349
+ol_ta,Other liabilities / assets,H1,(1) No controls,s_sust,-0.00948893960751307,0.007585399735416336,0.21179385630290082,1394,349
+ol_ta,Other liabilities / assets,H1,(2) Main: + FY22 controls x period,s_during,-0.0008146623941992481,0.00620686514736373,0.895651942674568,1394,349
+ol_ta,Other liabilities / assets,H1,(2) Main: + FY22 controls x period,s_sust,-0.008320240104255522,0.007713608182852468,0.2814933564011811,1394,349
+ol_ta,Other liabilities / assets,H1,(3) + COVID exposure x period,s_during,-0.0008299853550558636,0.00618388625107874,0.8933082267770871,1394,349
+ol_ta,Other liabilities / assets,H1,(3) + COVID exposure x period,s_sust,-0.008269285105937172,0.0077268934369869886,0.28527310487472285,1394,349
+ol_ta,Other liabilities / assets,H1,(4) Sector x year FE,s_during,-0.0010239764782628252,0.006328831574519887,0.8715607914408854,1394,349
+ol_ta,Other liabilities / assets,H1,(4) Sector x year FE,s_sust,-0.00559769302996868,0.008466814920620503,0.5089643069036347,1394,349
+ol_ta,Other liabilities / assets,H1,Bottom vs top third,s_during,0.005098034127975615,0.007929664290477373,0.5209195409490659,930,233
+ol_ta,Other liabilities / assets,H1,Bottom vs top third,s_sust,-0.008350578002697881,0.010061295454142935,0.40740869915628186,930,233
+ol_ta,Other liabilities / assets,H1,Borrowers only (debt >= 1% TA in FY22),s_during,-0.004973441580105999,0.006083801108810906,0.4142767775812968,1242,311
+ol_ta,Other liabilities / assets,H1,Borrowers only (debt >= 1% TA in FY22),s_sust,-0.010375052963413737,0.00841344098747522,0.21845325387317668,1242,311
+ol_sales,Other liabilities / sales,H1,(1) No controls,s_during,1.821530785525868,1.8543619733873236,0.3266368762011555,1392,349
+ol_sales,Other liabilities / sales,H1,(1) No controls,s_sust,10.18867989204335,10.266449952056591,0.3216798673071055,1392,349
+ol_sales,Other liabilities / sales,H1,(2) Main: + FY22 controls x period,s_during,2.4975538291502897,2.5176829525733333,0.3218843784281254,1392,349
+ol_sales,Other liabilities / sales,H1,(2) Main: + FY22 controls x period,s_sust,13.891445220442385,13.821318234580282,0.31555963471491627,1392,349
+ol_sales,Other liabilities / sales,H1,(3) + COVID exposure x period,s_during,2.506837721514081,2.504845988376491,0.3176212242997436,1392,349
+ol_sales,Other liabilities / sales,H1,(3) + COVID exposure x period,s_sust,14.005548131802012,13.814431599596745,0.31136606177952464,1392,349
+ol_sales,Other liabilities / sales,H1,(4) Sector x year FE,s_during,3.9077292689617855,3.5669963732941783,0.27404483726961776,1392,349
+ol_sales,Other liabilities / sales,H1,(4) Sector x year FE,s_sust,21.564726231400158,19.56212207373531,0.2710619766061312,1392,349
+ol_sales,Other liabilities / sales,H1,Bottom vs top third,s_during,0.02173404027316294,0.05296175008773337,0.681911518406454,929,233
+ol_sales,Other liabilities / sales,H1,Bottom vs top third,s_sust,-0.07380786120536444,0.05983168956820832,0.21860347660817747,929,233
+ol_sales,Other liabilities / sales,H1,Borrowers only (debt >= 1% TA in FY22),s_during,2.91784164804592,2.964882137743696,0.32581703421098196,1240,311
+ol_sales,Other liabilities / sales,H1,Borrowers only (debt >= 1% TA in FY22),s_sust,16.324326189453764,16.222283692558225,0.31506076964559415,1240,311
+debt_ol,Debt / (debt + other liabilities),H1,(1) No controls,s_during,-0.006019767525542441,0.011982962556991035,0.6157316580623612,1394,349
+debt_ol,Debt / (debt + other liabilities),H1,(1) No controls,s_sust,-0.022010568400299982,0.017527390637720262,0.21003776498962587,1394,349
+debt_ol,Debt / (debt + other liabilities),H1,(2) Main: + FY22 controls x period,s_during,-0.013294546208407778,0.012449795304309215,0.2863272092595843,1394,349
+debt_ol,Debt / (debt + other liabilities),H1,(2) Main: + FY22 controls x period,s_sust,-0.03311367304241783,0.017153923679628633,0.05437144015935264,1394,349
+debt_ol,Debt / (debt + other liabilities),H1,(3) + COVID exposure x period,s_during,-0.013286250522788584,0.012474494391867172,0.2875811892678453,1394,349
+debt_ol,Debt / (debt + other liabilities),H1,(3) + COVID exposure x period,s_sust,-0.03321827710627248,0.01709967636602599,0.052867681868930136,1394,349
+debt_ol,Debt / (debt + other liabilities),H1,(4) Sector x year FE,s_during,-0.002019118920612402,0.012671724518476727,0.8734930504001294,1394,349
+debt_ol,Debt / (debt + other liabilities),H1,(4) Sector x year FE,s_sust,-0.013318136219180437,0.018623001407747464,0.47499928355160514,1394,349
+debt_ol,Debt / (debt + other liabilities),H1,Bottom vs top third,s_during,-0.021865108589281153,0.01508186174761902,0.14847539266554524,930,233
+debt_ol,Debt / (debt + other liabilities),H1,Bottom vs top third,s_sust,-0.04268576109174091,0.020219362399664684,0.03583112402970707,930,233
+debt_ol,Debt / (debt + other liabilities),H1,Borrowers only (debt >= 1% TA in FY22),s_during,-0.02658571244057947,0.012711885692699921,0.03730536158423388,1242,311
+debt_ol,Debt / (debt + other liabilities),H1,Borrowers only (debt >= 1% TA in FY22),s_sust,-0.049272730031720106,0.01757423174684045,0.005370673945025084,1242,311
+ln_ta,ln(total assets),H1,(1) No controls,s_during,0.17425721153430135,0.032807265319689104,1.943529383656442e-07,1394,349
+ln_ta,ln(total assets),H1,(1) No controls,s_sust,0.3341019928884152,0.045836945480959325,2.115971169730104e-12,1394,349
+ln_ta,ln(total assets),H1,(2) Main: + FY22 controls x period,s_during,0.1667578374008863,0.036976651763660516,8.881572403830557e-06,1394,349
+ln_ta,ln(total assets),H1,(2) Main: + FY22 controls x period,s_sust,0.3189761418105793,0.05024083070981481,6.768605236855519e-10,1394,349
+ln_ta,ln(total assets),H1,(3) + COVID exposure x period,s_during,0.16666470780531148,0.036936462241241697,8.787709174427588e-06,1394,349
+ln_ta,ln(total assets),H1,(3) + COVID exposure x period,s_sust,0.31870088089584697,0.050150371847552805,6.537485737535278e-10,1394,349
+ln_ta,ln(total assets),H1,(4) Sector x year FE,s_during,0.16729986926446017,0.04753014205568322,0.000489143799720064,1394,349
+ln_ta,ln(total assets),H1,(4) Sector x year FE,s_sust,0.31350873162626053,0.060091204878349,3.126609477688197e-07,1394,349
+ln_ta,ln(total assets),H1,Bottom vs top third,s_during,0.23345230890501614,0.05251960066425647,1.3621068736401887e-05,930,233
+ln_ta,ln(total assets),H1,Bottom vs top third,s_sust,0.438230256954752,0.06833146693865727,7.899522378579785e-10,930,233
+ln_ta,ln(total assets),H1,Borrowers only (debt >= 1% TA in FY22),s_during,0.15644662519894156,0.034644537013168324,8.976092497154072e-06,1242,311
+ln_ta,ln(total assets),H1,Borrowers only (debt >= 1% TA in FY22),s_sust,0.32062530031746883,0.049462735542164994,3.557785465675582e-10,1242,311
+ln_debt,ln(borrowings),H1,(1) No controls,s_during,0.045866863367578836,0.08551997740341578,0.592073697790645,1380,349
+ln_debt,ln(borrowings),H1,(1) No controls,s_sust,0.09892648062665288,0.12892101568181163,0.4433986329057133,1380,349
+ln_debt,ln(borrowings),H1,(2) Main: + FY22 controls x period,s_during,0.005638332539447635,0.08990223228717661,0.9500284484953634,1380,349
+ln_debt,ln(borrowings),H1,(2) Main: + FY22 controls x period,s_sust,0.024288396641888386,0.13668007083936043,0.8590599754834654,1380,349
+ln_debt,ln(borrowings),H1,(3) + COVID exposure x period,s_during,0.006051804109116196,0.09009723706472417,0.9464851827642105,1380,349
+ln_debt,ln(borrowings),H1,(3) + COVID exposure x period,s_sust,0.022382005846682408,0.13585677441796293,0.8692387171038573,1380,349
+ln_debt,ln(borrowings),H1,(4) Sector x year FE,s_during,0.10547557947740005,0.10238468447271082,0.3036367303346368,1380,349
+ln_debt,ln(borrowings),H1,(4) Sector x year FE,s_sust,0.14650756948927607,0.162040325095686,0.36654522979136656,1380,349
+ln_debt,ln(borrowings),H1,Bottom vs top third,s_during,-0.017208225022436463,0.10636121937596106,0.87161172034281,919,233
+ln_debt,ln(borrowings),H1,Bottom vs top third,s_sust,0.04244950144452354,0.14664844369525198,0.7724845467550641,919,233
+ln_debt,ln(borrowings),H1,Borrowers only (debt >= 1% TA in FY22),s_during,-0.07702361045396829,0.0826888964172952,0.3523266940273819,1240,311
+ln_debt,ln(borrowings),H1,Borrowers only (debt >= 1% TA in FY22),s_sust,-0.08878280137621847,0.1254778153606035,0.4797515235090795,1240,311
+ln_ol,ln(other liabilities),H1,(1) No controls,s_during,0.15237534730685642,0.043774770711499066,0.00056332975160504,1394,349
+ln_ol,ln(other liabilities),H1,(1) No controls,s_sust,0.2879104268052986,0.06289966005435853,6.5645947836167315e-06,1394,349
+ln_ol,ln(other liabilities),H1,(2) Main: + FY22 controls x period,s_during,0.14657729253697382,0.048935474840877714,0.00293807166306001,1394,349
+ln_ol,ln(other liabilities),H1,(2) Main: + FY22 controls x period,s_sust,0.27600760923983925,0.06661931130819992,4.307002985025776e-05,1394,349
+ln_ol,ln(other liabilities),H1,(3) + COVID exposure x period,s_during,0.14642399575051604,0.048799684236254075,0.0028896858007678044,1394,349
+ln_ol,ln(other liabilities),H1,(3) + COVID exposure x period,s_sust,0.275911448735424,0.06664245170430343,4.358879373014624e-05,1394,349
+ln_ol,ln(other liabilities),H1,(4) Sector x year FE,s_during,0.15254137539164736,0.06334698233029953,0.016558465375541852,1394,349
+ln_ol,ln(other liabilities),H1,(4) Sector x year FE,s_sust,0.28146887972224294,0.0882080510996646,0.0015470085749846514,1394,349
+ln_ol,ln(other liabilities),H1,Bottom vs top third,s_during,0.2243789140217756,0.0687365848523371,0.0012628603174257463,930,233
+ln_ol,ln(other liabilities),H1,Bottom vs top third,s_sust,0.39484574464005895,0.09276288000657541,3.015741784253396e-05,930,233
+ln_ol,ln(other liabilities),H1,Borrowers only (debt >= 1% TA in FY22),s_during,0.13329093128744313,0.04587776751741815,0.003932366430117235,1242,311
+ln_ol,ln(other liabilities),H1,Borrowers only (debt >= 1% TA in FY22),s_sust,0.2824702992111784,0.06781749953390036,4.0381563086444644e-05,1242,311
+src_debt,New funding from debt / lagged assets,H1,(1) No controls,s_during,0.04980774285366578,0.04162287616287689,0.232260142267188,1388,349
+src_debt,New funding from debt / lagged assets,H1,(1) No controls,s_sust,-0.031794175774588755,0.06137596191691512,0.6047712122510281,1388,349
+src_debt,New funding from debt / lagged assets,H1,(2) Main: + FY22 controls x period,s_during,0.07548282418927854,0.047602141399706255,0.11371508585187855,1388,349
+src_debt,New funding from debt / lagged assets,H1,(2) Main: + FY22 controls x period,s_sust,-0.023308142767006816,0.07095495700893598,0.7427371899487978,1388,349
+src_debt,New funding from debt / lagged assets,H1,(3) + COVID exposure x period,s_during,0.0754772393465897,0.04765411839234359,0.11413490375063713,1388,349
+src_debt,New funding from debt / lagged assets,H1,(3) + COVID exposure x period,s_sust,-0.023262076492119754,0.07107929782134473,0.7436609365636833,1388,349
+src_debt,New funding from debt / lagged assets,H1,(4) Sector x year FE,s_during,0.12430101775564509,0.07050559795261656,0.0787789752653027,1388,349
+src_debt,New funding from debt / lagged assets,H1,(4) Sector x year FE,s_sust,-0.026315875271662945,0.10917231360093767,0.8096591079807407,1388,349
+src_debt,New funding from debt / lagged assets,H1,Bottom vs top third,s_during,0.11447996179936012,0.07018883610379267,0.10424113341261784,926,233
+src_debt,New funding from debt / lagged assets,H1,Bottom vs top third,s_sust,-0.025789821655885076,0.10691799379983397,0.8096044459145028,926,233
+src_debt,New funding from debt / lagged assets,H1,Borrowers only (debt >= 1% TA in FY22),s_during,0.07058099531203398,0.0522401789929696,0.17765299958629507,1238,311
+src_debt,New funding from debt / lagged assets,H1,Borrowers only (debt >= 1% TA in FY22),s_sust,-0.008315294676951902,0.07727752199534135,0.9143802086665741,1238,311
+src_ol,New funding from other liab. / lagged assets,H1,(1) No controls,s_during,0.014173637610321106,0.014715069908399608,0.33611317799182655,1388,349
+src_ol,New funding from other liab. / lagged assets,H1,(1) No controls,s_sust,-0.0014279547788940625,0.021829617991317316,0.9478822249757515,1388,349
+src_ol,New funding from other liab. / lagged assets,H1,(2) Main: + FY22 controls x period,s_during,0.03363192278894968,0.017453914809032436,0.05480620057531622,1388,349
+src_ol,New funding from other liab. / lagged assets,H1,(2) Main: + FY22 controls x period,s_sust,0.00896425584113809,0.027332606121446668,0.7431321020513072,1388,349
+src_ol,New funding from other liab. / lagged assets,H1,(3) + COVID exposure x period,s_during,0.03359777321207312,0.017375987256795504,0.05397614010574944,1388,349
+src_ol,New funding from other liab. / lagged assets,H1,(3) + COVID exposure x period,s_sust,0.00910782025391745,0.027314316090210473,0.7389992669146022,1388,349
+src_ol,New funding from other liab. / lagged assets,H1,(4) Sector x year FE,s_during,0.03507709395549831,0.01718985803509002,0.04204799729389072,1388,349
+src_ol,New funding from other liab. / lagged assets,H1,(4) Sector x year FE,s_sust,0.015033998247678537,0.02526420146174775,0.5521826287965921,1388,349
+src_ol,New funding from other liab. / lagged assets,H1,Bottom vs top third,s_during,0.06415705859075203,0.022475971894112233,0.0047010228571611155,926,233
+src_ol,New funding from other liab. / lagged assets,H1,Bottom vs top third,s_sust,0.014056092755225326,0.03637362568874792,0.6995276802495645,926,233
+src_ol,New funding from other liab. / lagged assets,H1,Borrowers only (debt >= 1% TA in FY22),s_during,0.022248928047278377,0.01465550236707381,0.1300012792824131,1238,311
+src_ol,New funding from other liab. / lagged assets,H1,Borrowers only (debt >= 1% TA in FY22),s_sust,0.032801591025029705,0.017097835451076418,0.055970388550230336,1238,311
+int_op,Interest / operating profit,H2,(1) No controls,s_during,-0.04963146680182533,0.04753949510028925,0.29721407763470503,1344,346
+int_op,Interest / operating profit,H2,(1) No controls,s_sust,-0.09163132719398948,0.058345265802621935,0.11721513540048947,1344,346
+int_op,Interest / operating profit,H2,(2) Main: + FY22 controls x period,s_during,-0.07461024742088163,0.056044215613369336,0.18397764482626952,1344,346
+int_op,Interest / operating profit,H2,(2) Main: + FY22 controls x period,s_sust,-0.12803561654647283,0.06263142494273435,0.041685536357839496,1344,346
+int_op,Interest / operating profit,H2,(3) + COVID exposure x period,s_during,-0.0718238187026188,0.05531382707500858,0.19499021463023866,1344,346
+int_op,Interest / operating profit,H2,(3) + COVID exposure x period,s_sust,-0.12392452119002051,0.061592960658992627,0.0449977953056638,1344,346
+int_op,Interest / operating profit,H2,(4) Sector x year FE,s_during,-0.04944562644074047,0.05301642097296505,0.35165428708165064,1344,346
+int_op,Interest / operating profit,H2,(4) Sector x year FE,s_sust,-0.11779873810585714,0.0684061737100126,0.08595703811594327,1344,346
+int_op,Interest / operating profit,H2,Bottom vs top third,s_during,-0.03540376290825665,0.04657013267178876,0.447898893848677,903,231
+int_op,Interest / operating profit,H2,Bottom vs top third,s_sust,-0.06587954938616347,0.050412062634931004,0.19257857190120362,903,231
+int_op,Interest / operating profit,H2,Borrowers only (debt >= 1% TA in FY22),s_during,-0.09243043425114338,0.06400333798856936,0.1497131697988932,1202,309
+int_op,Interest / operating profit,H2,Borrowers only (debt >= 1% TA in FY22),s_sust,-0.1617807353840104,0.07010599404405522,0.021680742213264038,1202,309
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,(1) No controls,s_during,-0.03769395532595144,0.02890882563363101,0.19318233527249234,1252,330
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,(1) No controls,s_sust,-0.03345074372195062,0.03584522328738229,0.3514013372437101,1252,330
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,(2) Main: + FY22 controls x period,s_during,-0.057577064204789516,0.03415470643165447,0.0927877294228654,1252,330
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,(2) Main: + FY22 controls x period,s_sust,-0.06019412158568503,0.04036511766463136,0.13685637386155988,1252,330
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,(3) + COVID exposure x period,s_during,-0.05660888845082168,0.03404576923686812,0.09731902471723254,1252,330
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,(3) + COVID exposure x period,s_sust,-0.05943852627108518,0.040383079790331955,0.14201266487014952,1252,330
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,(4) Sector x year FE,s_during,-0.03238424013883148,0.03646912312349923,0.3751945066304297,1252,330
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,(4) Sector x year FE,s_sust,-0.017691931054403733,0.038458161646650134,0.6457981290148376,1252,330
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,Bottom vs top third,s_during,-0.07906585181547607,0.04071523443111644,0.05342313832116666,841,221
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,Bottom vs top third,s_sust,-0.08600555270715905,0.04617991987062337,0.06387967678939768,841,221
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,Borrowers only (debt >= 1% TA in FY22),s_during,-0.05581292600787555,0.03411809581946105,0.1028806930255609,1213,311
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,Borrowers only (debt >= 1% TA in FY22),s_sust,-0.06343406885349659,0.040683501116345645,0.11996726677243605,1213,311
+int_debt,Interest / lagged debt,H2,(1) No controls,s_during,-0.0029235208276275873,0.013369836420893294,0.8270462715546834,1250,330
+int_debt,Interest / lagged debt,H2,(1) No controls,s_sust,0.004540607476293719,0.02242662622360946,0.8396783407923177,1250,330
+int_debt,Interest / lagged debt,H2,(2) Main: + FY22 controls x period,s_during,-0.0027461464236619936,0.012690835249354177,0.8288193058323089,1250,330
+int_debt,Interest / lagged debt,H2,(2) Main: + FY22 controls x period,s_sust,0.001677568589429003,0.028748902586878063,0.9535033235606034,1250,330
+int_debt,Interest / lagged debt,H2,(3) + COVID exposure x period,s_during,-0.0026315536665766394,0.012682765346674563,0.8357551616116624,1250,330
+int_debt,Interest / lagged debt,H2,(3) + COVID exposure x period,s_sust,0.0019364219194150838,0.0289525707158904,0.9467158260111384,1250,330
+int_debt,Interest / lagged debt,H2,(4) Sector x year FE,s_during,-0.0016729115673324384,0.015567187942121445,0.9144864229746363,1250,330
+int_debt,Interest / lagged debt,H2,(4) Sector x year FE,s_sust,-0.0313697899076988,0.027146321698577523,0.24869085962591697,1250,330
+int_debt,Interest / lagged debt,H2,Bottom vs top third,s_during,3.106150632139522e-05,0.015387658953354984,0.9983912216572801,838,221
+int_debt,Interest / lagged debt,H2,Bottom vs top third,s_sust,0.00039222722854938166,0.01707644826550473,0.9816958999808841,838,221
+int_debt,Interest / lagged debt,H2,Borrowers only (debt >= 1% TA in FY22),s_during,-0.0011811893495512205,0.012185404974164028,0.9228408401318365,1214,311
+int_debt,Interest / lagged debt,H2,Borrowers only (debt >= 1% TA in FY22),s_sust,0.007640358485639279,0.029019050674662747,0.7925037675611423,1214,311
+int_sales,Interest / sales,H2,(1) No controls,s_during,0.00028641036406812365,0.0042354551728456995,0.9461252989124964,1392,349
+int_sales,Interest / sales,H2,(1) No controls,s_sust,-0.001371037724131065,0.007970624936144425,0.8635286141960318,1392,349
+int_sales,Interest / sales,H2,(2) Main: + FY22 controls x period,s_during,-0.005564321646841475,0.0050842368704833015,0.2745250495535693,1392,349
+int_sales,Interest / sales,H2,(2) Main: + FY22 controls x period,s_sust,-0.006912568167456629,0.010273721628155038,0.501495790027186,1392,349
+int_sales,Interest / sales,H2,(3) + COVID exposure x period,s_during,-0.005538656499277733,0.005000745199739282,0.26881413548241695,1392,349
+int_sales,Interest / sales,H2,(3) + COVID exposure x period,s_sust,-0.006835733846983581,0.010197287046632222,0.5030803974881631,1392,349
+int_sales,Interest / sales,H2,(4) Sector x year FE,s_during,-0.00247097379808818,0.004800006516106117,0.6070297094881508,1392,349
+int_sales,Interest / sales,H2,(4) Sector x year FE,s_sust,0.0020990745057369274,0.012928475818120708,0.8711161632639457,1392,349
+int_sales,Interest / sales,H2,Bottom vs top third,s_during,-0.0023488943580448865,0.005726985811995336,0.6820781054414109,929,233
+int_sales,Interest / sales,H2,Bottom vs top third,s_sust,-0.01416123814977704,0.0072148228084017866,0.05086471128556613,929,233
+int_sales,Interest / sales,H2,Borrowers only (debt >= 1% TA in FY22),s_during,-0.007080713816920679,0.005818789217345737,0.22457904180328656,1240,311
+int_sales,Interest / sales,H2,Borrowers only (debt >= 1% TA in FY22),s_sust,-0.00849242410418254,0.011969203799349189,0.47853336097648264,1240,311
+op_margin,Operating margin,H2,(1) No controls,s_during,-0.1314885683651927,0.15907350528846384,0.40903586323986313,1392,349
+op_margin,Operating margin,H2,(1) No controls,s_sust,-0.753520934153928,0.7994195516099748,0.3465470670544403,1392,349
+op_margin,Operating margin,H2,(2) Main: + FY22 controls x period,s_during,-0.19207595003367015,0.21584103433428634,0.3741368023534033,1392,349
+op_margin,Operating margin,H2,(2) Main: + FY22 controls x period,s_sust,-1.0441639044514273,1.0769008702281693,0.3329189316093299,1392,349
+op_margin,Operating margin,H2,(3) + COVID exposure x period,s_during,-0.19287129025000146,0.21469761942215573,0.36962585029101147,1392,349
+op_margin,Operating margin,H2,(3) + COVID exposure x period,s_sust,-1.052954081606707,1.0763056679374776,0.32860361114317316,1392,349
+op_margin,Operating margin,H2,(4) Sector x year FE,s_during,-0.3117338376413226,0.3055066476292879,0.3082556047257331,1392,349
+op_margin,Operating margin,H2,(4) Sector x year FE,s_sust,-1.6420970180681975,1.5243114917382852,0.28210527997877727,1392,349
+op_margin,Operating margin,H2,Bottom vs top third,s_during,0.007715758271379683,0.0208825286383562,0.7121040873025474,929,233
+op_margin,Operating margin,H2,Bottom vs top third,s_sust,0.04164272985526649,0.01750804399148492,0.01819435114933725,929,233
+op_margin,Operating margin,H2,Borrowers only (debt >= 1% TA in FY22),s_during,-0.22689036784285246,0.25375067058908163,0.3719369753194116,1240,311
+op_margin,Operating margin,H2,Borrowers only (debt >= 1% TA in FY22),s_sust,-1.2315901679165955,1.2639383360593826,0.33061429589948294,1240,311
+cfo_conv,CFO / operating profit (cash conversion),H2,(1) No controls,s_during,-0.07234105607770072,0.14927592206389606,0.6282583981349124,1344,346
+cfo_conv,CFO / operating profit (cash conversion),H2,(1) No controls,s_sust,0.9150883993752879,0.5249402506612897,0.08218537337514598,1344,346
+cfo_conv,CFO / operating profit (cash conversion),H2,(2) Main: + FY22 controls x period,s_during,-0.08203772015076922,0.15965304397438534,0.6076857983137537,1344,346
+cfo_conv,CFO / operating profit (cash conversion),H2,(2) Main: + FY22 controls x period,s_sust,0.8066609786113144,0.46699117962133285,0.08499835330315769,1344,346
+cfo_conv,CFO / operating profit (cash conversion),H2,(3) + COVID exposure x period,s_during,-0.07816449992139618,0.15769903674489802,0.6204525946148771,1344,346
+cfo_conv,CFO / operating profit (cash conversion),H2,(3) + COVID exposure x period,s_sust,0.8194136563973287,0.47708241220531944,0.08677578514507299,1344,346
+cfo_conv,CFO / operating profit (cash conversion),H2,(4) Sector x year FE,s_during,-0.2423446862226408,0.20339686589731631,0.2342815389332011,1344,346
+cfo_conv,CFO / operating profit (cash conversion),H2,(4) Sector x year FE,s_sust,0.749119049909226,0.3914637157620137,0.056493971191408796,1344,346
+cfo_conv,CFO / operating profit (cash conversion),H2,Bottom vs top third,s_during,0.10218357013712795,0.20180752747899833,0.6131017907939191,903,231
+cfo_conv,CFO / operating profit (cash conversion),H2,Bottom vs top third,s_sust,0.25851242442130834,0.21718410494378446,0.23515889659591882,903,231
+cfo_conv,CFO / operating profit (cash conversion),H2,Borrowers only (debt >= 1% TA in FY22),s_during,-0.04443825465477284,0.1707822351234394,0.7948801285985329,1202,309
+cfo_conv,CFO / operating profit (cash conversion),H2,Borrowers only (debt >= 1% TA in FY22),s_sust,0.7066014042579449,0.49875672278161,0.15757381029875778,1202,309
+oa_sales,Other assets / sales (working capital),H2,(1) No controls,s_during,3.1654702632268656,3.297070073222352,0.3376785934714402,1392,349
+oa_sales,Other assets / sales (working capital),H2,(1) No controls,s_sust,17.955014881141658,18.090809134223594,0.321646315999995,1392,349
+oa_sales,Other assets / sales (working capital),H2,(2) Main: + FY22 controls x period,s_during,4.3673456979222225,4.476395900813278,0.3299211713113282,1392,349
+oa_sales,Other assets / sales (working capital),H2,(2) Main: + FY22 controls x period,s_sust,24.488813687866063,24.354284697709534,0.3153433234690293,1392,349
+oa_sales,Other assets / sales (working capital),H2,(3) + COVID exposure x period,s_during,4.38375185356994,4.453952027625719,0.3256819607326414,1392,349
+oa_sales,Other assets / sales (working capital),H2,(3) + COVID exposure x period,s_sust,24.689743099367462,24.342089193522988,0.311152871749317,1392,349
+oa_sales,Other assets / sales (working capital),H2,(4) Sector x year FE,s_during,6.8524648744698435,6.343039193262662,0.2807511395993339,1392,349
+oa_sales,Other assets / sales (working capital),H2,(4) Sector x year FE,s_sust,37.95164210482878,34.47095642449581,0.27166871603035864,1392,349
+oa_sales,Other assets / sales (working capital),H2,Bottom vs top third,s_during,-0.053257059478368826,0.07166664955902384,0.45815969102886284,929,233
+oa_sales,Other assets / sales (working capital),H2,Bottom vs top third,s_sust,-0.07713824212672328,0.10335107304545858,0.456198982430813,929,233
+oa_sales,Other assets / sales (working capital),H2,Borrowers only (debt >= 1% TA in FY22),s_during,5.135717328202219,5.271602918941097,0.3307053559729256,1240,311
+oa_sales,Other assets / sales (working capital),H2,Borrowers only (debt >= 1% TA in FY22),s_sust,28.789306208415617,28.58534887861681,0.31465535192557226,1240,311
+div_ta,Dividends / lagged assets,H2,(1) No controls,s_during,-0.013801806472679253,0.009444008835145587,0.14479840803869518,1388,349
+div_ta,Dividends / lagged assets,H2,(1) No controls,s_sust,-0.012128306447888239,0.009884114102166998,0.22063310680106565,1388,349
+div_ta,Dividends / lagged assets,H2,(2) Main: + FY22 controls x period,s_during,-0.014412421803182349,0.010177905251955659,0.15765529903949643,1388,349
+div_ta,Dividends / lagged assets,H2,(2) Main: + FY22 controls x period,s_sust,-0.012332009988831653,0.010697399583645689,0.24978188452628347,1388,349
+div_ta,Dividends / lagged assets,H2,(3) + COVID exposure x period,s_during,-0.014410903825778847,0.010182269366540197,0.15787658803280322,1388,349
+div_ta,Dividends / lagged assets,H2,(3) + COVID exposure x period,s_sust,-0.01232354752251775,0.01070032372328606,0.2502355759639021,1388,349
+div_ta,Dividends / lagged assets,H2,(4) Sector x year FE,s_during,-0.016078517332744385,0.01071271439180687,0.13429288779323934,1388,349
+div_ta,Dividends / lagged assets,H2,(4) Sector x year FE,s_sust,-0.015075421557959254,0.011144726134869973,0.177031132967663,1388,349
+div_ta,Dividends / lagged assets,H2,Bottom vs top third,s_during,-0.016392897993533072,0.014424230313913102,0.25692685613562277,926,233
+div_ta,Dividends / lagged assets,H2,Bottom vs top third,s_sust,-0.015328157193541093,0.01562645012483518,0.32765841469399704,926,233
+div_ta,Dividends / lagged assets,H2,Borrowers only (debt >= 1% TA in FY22),s_during,-0.013882902298592204,0.011021153367723557,0.20873969547380836,1238,311
+div_ta,Dividends / lagged assets,H2,Borrowers only (debt >= 1% TA in FY22),s_sust,-0.010802345871582696,0.011743397059894129,0.3583582683269822,1238,311
+paid_div,Paid a dividend (0/1),H2,(1) No controls,s_during,-0.008583684722424652,0.032517926167170134,0.7919609939131665,1393,349
+paid_div,Paid a dividend (0/1),H2,(1) No controls,s_sust,0.006253481414194055,0.03788325202137314,0.8689827994090255,1393,349
+paid_div,Paid a dividend (0/1),H2,(2) Main: + FY22 controls x period,s_during,-0.0017781078062376417,0.031620719236026974,0.9551889700629373,1393,349
+paid_div,Paid a dividend (0/1),H2,(2) Main: + FY22 controls x period,s_sust,0.008893207057442731,0.03776964670485562,0.8139909187693928,1393,349
+paid_div,Paid a dividend (0/1),H2,(3) + COVID exposure x period,s_during,-0.0017886734741193765,0.03163667783655238,0.954945697028431,1393,349
+paid_div,Paid a dividend (0/1),H2,(3) + COVID exposure x period,s_sust,0.008732738881831516,0.037690374967916496,0.8169097042610369,1393,349
+paid_div,Paid a dividend (0/1),H2,(4) Sector x year FE,s_during,-0.028291389773545183,0.03244284284094764,0.38378892208496285,1393,349
+paid_div,Paid a dividend (0/1),H2,(4) Sector x year FE,s_sust,-0.0314574928831691,0.041357141287570544,0.44739299496384566,1393,349
+paid_div,Paid a dividend (0/1),H2,Bottom vs top third,s_during,0.026919232295114615,0.0408128292885685,0.5101790699564664,930,233
+paid_div,Paid a dividend (0/1),H2,Bottom vs top third,s_sust,0.054939602163871816,0.04785348939753206,0.25211824012955397,930,233
+paid_div,Paid a dividend (0/1),H2,Borrowers only (debt >= 1% TA in FY22),s_during,-0.0009390358914915205,0.03513409618200965,0.9786945181571487,1241,311
+paid_div,Paid a dividend (0/1),H2,Borrowers only (debt >= 1% TA in FY22),s_sust,0.014147545066036623,0.041673271540792006,0.7344725646334367,1241,311
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,(1) No controls,s_during,-0.02926672665180924,0.03937793850839092,0.45784602022759985,1388,349
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,(1) No controls,s_sust,0.02200489183801875,0.047600532830033064,0.644167657281707,1388,349
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,(2) Main: + FY22 controls x period,s_during,-0.05843565702688126,0.04246050460392985,0.16963363147788324,1388,349
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,(2) Main: + FY22 controls x period,s_sust,0.004575953332372977,0.05289016319644862,0.9311043728944511,1388,349
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,(3) + COVID exposure x period,s_during,-0.05840817848126793,0.0424756418105073,0.16998561851837563,1388,349
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,(3) + COVID exposure x period,s_sust,0.004784133977772567,0.05289534685876568,0.9279854175501799,1388,349
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,(4) Sector x year FE,s_during,-0.08174248898375916,0.0589262881239151,0.16626884998742625,1388,349
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,(4) Sector x year FE,s_sust,0.013542291910655813,0.07649709639040177,0.8595877003036676,1388,349
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,Bottom vs top third,s_during,-0.08649272620324161,0.06203575906605904,0.16457897587547662,926,233
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,Bottom vs top third,s_sust,0.019482921951456036,0.0790046953810731,0.8054323002623267,926,233
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,Borrowers only (debt >= 1% TA in FY22),s_during,-0.06664340078570113,0.04483922591587304,0.13822280470959972,1238,311
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,Borrowers only (debt >= 1% TA in FY22),s_sust,-0.01902298202060812,0.05614102250383734,0.7349575475280615,1238,311

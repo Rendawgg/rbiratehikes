@@ -1,0 +1,24 @@
+Firms: 349 (High debt 171, Low debt 178); main sample rows 1396
+Balance-sheet identity gap > 1% of TA: 0.041%
+
+Main spec (High debt x During | High debt x Sustained):
+  H1 Leverage (debt / assets)                             -0.042*** (0.012)  |  -0.065*** (0.020)   pre-p=0.00
+  H1 Total liabilities / assets (debt + other liab.)      -0.059*** (0.015)  |  -0.084*** (0.021)   pre-p=0.01
+  H1 Other liabilities / assets                           -0.017*** (0.006)  |  -0.019** (0.009)   pre-p=0.07
+  H1 Other liabilities / sales                            1.444 (1.439)  |  8.093 (8.112)   pre-p=0.56
+  H1 Debt / (debt + other liabilities)                    -0.025* (0.013)  |  -0.054*** (0.019)   pre-p=0.00
+  H1 ln(total assets)                                     -0.044 (0.039)  |  -0.030 (0.054)   pre-p=0.70
+  H1 ln(borrowings)                                       -0.195** (0.095)  |  -0.378*** (0.135)   pre-p=0.16
+  H1 ln(other liabilities)                                -0.115** (0.050)  |  -0.112 (0.070)   pre-p=0.12
+  H1 New funding from debt / lagged assets                0.006 (0.050)  |  0.132* (0.073)   pre-p=0.06
+  H1 New funding from other liab. / lagged assets         -0.034* (0.018)  |  0.017 (0.028)   pre-p=0.48
+  H2 Interest / operating profit                          -0.023 (0.037)  |  -0.089 (0.057)   pre-p=0.14
+  H2 Coverage < 1.5x (share of borrowers)                 0.009 (0.027)  |  0.013 (0.033)   pre-p=0.10
+  H2 Interest / lagged debt                               -0.005 (0.014)  |  0.006 (0.020)   pre-p=0.36
+  H2 Interest / sales                                     -0.005 (0.004)  |  -0.008 (0.007)   pre-p=0.00
+  H2 Operating margin                                     -0.166 (0.125)  |  -0.665 (0.632)   pre-p=0.43
+  H2 CFO / operating profit (cash conversion)             -0.179 (0.176)  |  0.638 (0.723)   pre-p=0.05
+  H2 Other assets / sales (working capital)               2.631 (2.560)  |  14.325 (14.294)   pre-p=0.40
+  H2 Dividends / lagged assets                            0.007 (0.008)  |  -0.000 (0.009)   pre-p=0.97
+  H2 Paid a dividend (0/1)                                0.054 (0.037)  |  0.060 (0.041)   pre-p=0.02
+  H2 Net paid to lenders & shareholders / lagged assets   -0.040 (0.047)  |  -0.124** (0.055)   pre-p=0.13

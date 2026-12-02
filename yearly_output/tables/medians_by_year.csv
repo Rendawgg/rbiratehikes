@@ -1,0 +1,141 @@
+outcome,label,hyp,fy,stat,Small,Large
+leverage,Leverage (debt / assets),H1,2019,median,0.14605698694980002,0.25363505533224157
+leverage,Leverage (debt / assets),H1,2020,median,0.16826581378820185,0.25884015147942485
+leverage,Leverage (debt / assets),H1,2021,median,0.15298617240364812,0.2326507898019342
+leverage,Leverage (debt / assets),H1,2022,median,0.13890878005184654,0.2242346342603412
+leverage,Leverage (debt / assets),H1,2023,median,0.1400494458213121,0.2315832523899596
+leverage,Leverage (debt / assets),H1,2024,median,0.1186862967157418,0.18206595802671027
+leverage,Leverage (debt / assets),H1,2025,median,0.1034407188253342,0.18733774834437086
+tl_ta,Total liabilities / assets (debt + other liab.),H1,2019,median,0.45911870008963496,0.5680824484697065
+tl_ta,Total liabilities / assets (debt + other liab.),H1,2020,median,0.44065341987358225,0.5823226320735366
+tl_ta,Total liabilities / assets (debt + other liab.),H1,2021,median,0.4232501732501732,0.5472179581091345
+tl_ta,Total liabilities / assets (debt + other liab.),H1,2022,median,0.42208703155613186,0.5348914740924006
+tl_ta,Total liabilities / assets (debt + other liab.),H1,2023,median,0.42546391318977117,0.5467448252168685
+tl_ta,Total liabilities / assets (debt + other liab.),H1,2024,median,0.4076279597334468,0.5261999492084991
+tl_ta,Total liabilities / assets (debt + other liab.),H1,2025,median,0.3897707231040564,0.5042405551272167
+ol_ta,Other liabilities / assets,H1,2019,median,0.26203088273711683,0.2613297065766231
+ol_ta,Other liabilities / assets,H1,2020,median,0.24220449631032087,0.24938805321487711
+ol_ta,Other liabilities / assets,H1,2021,median,0.23378628783199507,0.24607598212887227
+ol_ta,Other liabilities / assets,H1,2022,median,0.23365069328508165,0.26273551988834615
+ol_ta,Other liabilities / assets,H1,2023,median,0.23397088361307367,0.26956159822419534
+ol_ta,Other liabilities / assets,H1,2024,median,0.2251559714795009,0.2631555588431097
+ol_ta,Other liabilities / assets,H1,2025,median,0.21757748776508973,0.25800722640700596
+ol_sales,Other liabilities / sales,H1,2019,median,0.26635711270578305,0.38585103856876174
+ol_sales,Other liabilities / sales,H1,2020,median,0.2601363122912178,0.4037449151141874
+ol_sales,Other liabilities / sales,H1,2021,median,0.2986138613861386,0.43739575695103816
+ol_sales,Other liabilities / sales,H1,2022,median,0.2875536480686695,0.3911391686463779
+ol_sales,Other liabilities / sales,H1,2023,median,0.26852571666142816,0.338311996206733
+ol_sales,Other liabilities / sales,H1,2024,median,0.26346718903036237,0.344877644131066
+ol_sales,Other liabilities / sales,H1,2025,median,0.27517376581714487,0.3504729019666717
+debt_ol,Debt / (debt + other liabilities),H1,2019,median,0.3362604104193846,0.46140781073361475
+debt_ol,Debt / (debt + other liabilities),H1,2020,median,0.37766116518549864,0.4882556867869807
+debt_ol,Debt / (debt + other liabilities),H1,2021,median,0.3803559657218194,0.46457911393793816
+debt_ol,Debt / (debt + other liabilities),H1,2022,median,0.3424575846202139,0.43387470997679817
+debt_ol,Debt / (debt + other liabilities),H1,2023,median,0.3450023702731284,0.43943498452012386
+debt_ol,Debt / (debt + other liabilities),H1,2024,median,0.3452742359846185,0.4148473312096962
+debt_ol,Debt / (debt + other liabilities),H1,2025,median,0.30267379679144385,0.4418915825982852
+ln_ta,ln(total assets),H1,2019,median,7.861727003631369,9.614070642790631
+ln_ta,ln(total assets),H1,2020,median,7.850685647369212,9.616393471992076
+ln_ta,ln(total assets),H1,2021,median,7.902117546276448,9.70168975167376
+ln_ta,ln(total assets),H1,2022,median,8.06976004982291,9.906782119485557
+ln_ta,ln(total assets),H1,2023,median,8.223224509287888,9.980402296304254
+ln_ta,ln(total assets),H1,2024,median,8.416930769477844,10.101805482414681
+ln_ta,ln(total assets),H1,2025,median,8.569595870209286,10.22459231202622
+ln_debt,ln(borrowings),H1,2019,median,5.781657175251679,8.142645185942795
+ln_debt,ln(borrowings),H1,2020,median,5.877735781779639,8.269500767180615
+ln_debt,ln(borrowings),H1,2021,median,5.797565991880603,8.195885391314796
+ln_debt,ln(borrowings),H1,2022,median,6.013715156042802,8.287021855941319
+ln_debt,ln(borrowings),H1,2023,median,6.068425588244111,8.361115636840886
+ln_debt,ln(borrowings),H1,2024,median,6.134481467039194,8.2960476427647
+ln_debt,ln(borrowings),H1,2025,median,6.171700597410915,8.367879271722693
+ln_ol,ln(other liabilities),H1,2019,median,6.461448644722238,8.396831834745054
+ln_ol,ln(other liabilities),H1,2020,median,6.307067189742803,8.383991381571605
+ln_ol,ln(other liabilities),H1,2021,median,6.349138991379798,8.526548972272389
+ln_ol,ln(other liabilities),H1,2022,median,6.594413459749778,8.591186871324563
+ln_ol,ln(other liabilities),H1,2023,median,6.751500065188093,8.70549681988774
+ln_ol,ln(other liabilities),H1,2024,median,6.863803391452954,8.899048433885268
+ln_ol,ln(other liabilities),H1,2025,median,6.994849985833071,9.01724094201035
+src_debt,New funding from debt / lagged assets,H1,2019,median,,
+src_debt,New funding from debt / lagged assets,H1,2020,median,0.016818131407728705,0.00883676985494359
+src_debt,New funding from debt / lagged assets,H1,2021,median,-0.0032059916163529392,-0.0020503594614932966
+src_debt,New funding from debt / lagged assets,H1,2022,median,0.006734006734006734,0.0012703068298310872
+src_debt,New funding from debt / lagged assets,H1,2023,median,0.01053731092062727,0.00338409475465313
+src_debt,New funding from debt / lagged assets,H1,2024,median,0.006097560975609756,0.007451209164191769
+src_debt,New funding from debt / lagged assets,H1,2025,median,0.009889799378355468,0.011187083840481135
+src_ol,New funding from other liab. / lagged assets,H1,2019,median,,
+src_ol,New funding from other liab. / lagged assets,H1,2020,median,0.008017676767676767,0.008864667633437807
+src_ol,New funding from other liab. / lagged assets,H1,2021,median,0.02149270070460381,0.022877453055154873
+src_ol,New funding from other liab. / lagged assets,H1,2022,median,0.034742795583086454,0.03343066248816047
+src_ol,New funding from other liab. / lagged assets,H1,2023,median,0.03640458640458641,0.020969008359891
+src_ol,New funding from other liab. / lagged assets,H1,2024,median,0.02517834662190516,0.026348291477974475
+src_ol,New funding from other liab. / lagged assets,H1,2025,median,0.029964976002075497,0.021765590320040093
+int_op,Interest / operating profit,H2,2019,median,0.1,0.17310344827586208
+int_op,Interest / operating profit,H2,2020,median,0.1197245779306318,0.20673526660430308
+int_op,Interest / operating profit,H2,2021,median,0.09782608695652174,0.12980769230769232
+int_op,Interest / operating profit,H2,2022,median,0.06684491978609626,0.10661127863940997
+int_op,Interest / operating profit,H2,2023,median,0.06873798528404446,0.15426997245179064
+int_op,Interest / operating profit,H2,2024,median,0.08871575142981769,0.13385268721071036
+int_op,Interest / operating profit,H2,2025,median,0.08211143695014662,0.1412837067983289
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,2019,mean,0.1092436974789916,0.125
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,2020,mean,0.14084507042253522,0.12987012987012986
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,2021,mean,0.14935064935064934,0.14375
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,2022,mean,0.11688311688311688,0.09615384615384616
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,2023,mean,0.10526315789473684,0.09433962264150944
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,2024,mean,0.0915032679738562,0.10493827160493827
+cov_lt15,Coverage < 1.5x (share of borrowers),H2,2025,mean,0.057692307692307696,0.0625
+int_debt,Interest / lagged debt,H2,2019,median,,
+int_debt,Interest / lagged debt,H2,2020,median,0.11175916106987156,0.08199811498586239
+int_debt,Interest / lagged debt,H2,2021,median,0.08450704225352113,0.07367557696271844
+int_debt,Interest / lagged debt,H2,2022,median,0.08469387755102041,0.07737318477687888
+int_debt,Interest / lagged debt,H2,2023,median,0.09704390683960967,0.08506075768406005
+int_debt,Interest / lagged debt,H2,2024,median,0.1,0.0899142265601893
+int_debt,Interest / lagged debt,H2,2025,median,0.09742292870905588,0.09164346719278135
+int_sales,Interest / sales,H2,2019,median,0.013184584178498986,0.02061704922818914
+int_sales,Interest / sales,H2,2020,median,0.017141742692844898,0.027669614977275173
+int_sales,Interest / sales,H2,2021,median,0.014281935995768316,0.024482511460994137
+int_sales,Interest / sales,H2,2022,median,0.010936757013789824,0.017067063932596348
+int_sales,Interest / sales,H2,2023,median,0.012278848103406799,0.01950252757352941
+int_sales,Interest / sales,H2,2024,median,0.012282856641516056,0.02199205448354143
+int_sales,Interest / sales,H2,2025,median,0.013403542364767831,0.021882598124348732
+op_margin,Operating margin,H2,2019,median,0.1559259259259259,0.17867288779455082
+op_margin,Operating margin,H2,2020,median,0.14617789081246158,0.17382731553526257
+op_margin,Operating margin,H2,2021,median,0.16,0.20117684403792943
+op_margin,Operating margin,H2,2022,median,0.15457115928369464,0.18944961633601495
+op_margin,Operating margin,H2,2023,median,0.1502673555281527,0.1491450412391873
+op_margin,Operating margin,H2,2024,median,0.16617555138851683,0.17666283897182228
+op_margin,Operating margin,H2,2025,median,0.17237624591674344,0.18247899879993143
+cfo_conv,CFO / operating profit (cash conversion),H2,2019,median,0.6931455626738814,0.6936267760766603
+cfo_conv,CFO / operating profit (cash conversion),H2,2020,median,0.8266516409150454,0.8126964173475801
+cfo_conv,CFO / operating profit (cash conversion),H2,2021,median,0.8522427440633246,0.9508790072388832
+cfo_conv,CFO / operating profit (cash conversion),H2,2022,median,0.5906406179009541,0.767566219520016
+cfo_conv,CFO / operating profit (cash conversion),H2,2023,median,0.7125465386068095,0.8078766503888587
+cfo_conv,CFO / operating profit (cash conversion),H2,2024,median,0.727850702731371,0.8639847684242092
+cfo_conv,CFO / operating profit (cash conversion),H2,2025,median,0.733921815889029,0.8308443423319931
+oa_sales,Other assets / sales (working capital),H2,2019,median,0.5298983691798629,0.6312541229614059
+oa_sales,Other assets / sales (working capital),H2,2020,median,0.5523555223206726,0.6355462549938263
+oa_sales,Other assets / sales (working capital),H2,2021,median,0.6676360614873287,0.7065915922297608
+oa_sales,Other assets / sales (working capital),H2,2022,median,0.6253915607149438,0.646734360475671
+oa_sales,Other assets / sales (working capital),H2,2023,median,0.5909564165598253,0.5742203742203742
+oa_sales,Other assets / sales (working capital),H2,2024,median,0.5600287562904386,0.5500188675498004
+oa_sales,Other assets / sales (working capital),H2,2025,median,0.6012122742770551,0.5704975519386
+div_ta,Dividends / lagged assets,H2,2019,median,,
+div_ta,Dividends / lagged assets,H2,2020,median,0.007659118769502288,0.00781869688385269
+div_ta,Dividends / lagged assets,H2,2021,median,0.005505888430802946,0.010152034030882454
+div_ta,Dividends / lagged assets,H2,2022,median,0.010888030888030887,0.012516077412075301
+div_ta,Dividends / lagged assets,H2,2023,median,0.012938043001843279,0.010451881902186164
+div_ta,Dividends / lagged assets,H2,2024,median,0.01219032638615808,0.012434081840231596
+div_ta,Dividends / lagged assets,H2,2025,median,0.012699886749716876,0.013190327280783225
+paid_div,Paid a dividend (0/1),H2,2019,mean,0.7163120567375887,0.7975460122699386
+paid_div,Paid a dividend (0/1),H2,2020,mean,0.6211180124223602,0.7
+paid_div,Paid a dividend (0/1),H2,2021,mean,0.591715976331361,0.7126436781609196
+paid_div,Paid a dividend (0/1),H2,2022,mean,0.7011494252873564,0.7758620689655172
+paid_div,Paid a dividend (0/1),H2,2023,mean,0.7183908045977011,0.7942857142857143
+paid_div,Paid a dividend (0/1),H2,2024,mean,0.7398843930635838,0.8228571428571428
+paid_div,Paid a dividend (0/1),H2,2025,mean,0.7745664739884393,0.84
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,2019,median,,
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,2020,median,0.049820278694792594,0.034963594910642055
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,2021,median,0.027937006533351086,0.04085558648001152
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,2022,median,0.018658892128279883,0.033040695539277444
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,2023,median,0.022379914392662372,0.03633879781420765
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,2024,median,0.01955128205128205,0.0358987829437002
+payout_ta,Net paid to lenders & shareholders / lagged assets,H2,2025,median,0.018650088809946713,0.03083223823968224

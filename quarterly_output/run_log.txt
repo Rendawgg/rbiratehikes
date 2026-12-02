@@ -1,0 +1,15 @@
+Quarterly panel: 7771 firm-quarters, 335 firms, Q1 FY2019 to Q4 FY2025
+Quarters per firm: median 24, min 2
+
+Quarters vs annual (share of firm-years off by > 5%):
+        variable  firm_years  median_abs_gap  share_gap_over_5pct
+           sales        1921           0.000                0.072
+operating_profit        1921           0.002                0.105
+        interest        1915           0.003                0.208
+
+Quarterly main spec (Small x During | Small x Sustained):
+  Interest / operating profit                   -0.195 (0.195) | -0.228 (0.223)
+  Coverage < 1.5x (share of borrowers)          -0.058** (0.027) | -0.061** (0.029)
+  Interest / debt carried in (annualised)       -0.005 (0.013) | 0.016 (0.028)
+  Interest / sales                              -0.020** (0.010) | -0.018 (0.013)
+  Operating margin                              -0.148 (0.181) | -0.585 (0.606)
